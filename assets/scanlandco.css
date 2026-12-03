@@ -439,12 +439,6 @@ footer.site-foot a { color: inherit; text-decoration: underline; }
 /* ============================================================
    Refresh: lighter section headings, icons and tags on cards
    ============================================================ */
-.subtitle {
-  margin: -18px 0 28px;
-  font-size: 1.05rem;
-  opacity: 0.85;
-}
-
 /* Section headings: a centered title between thin rules, not a filled bar */
 .section-header { margin-bottom: 28px; }
 .section-header h2 {
@@ -502,5 +496,4 @@ footer.site-foot a { color: inherit; text-decoration: underline; }
 @media (max-width: 768px) {
   .software-grid { grid-template-columns: 1fr; gap: 15px; }
   .software-grid > :last-child:nth-child(odd) { width: 100%; }
-  .subtitle { margin-top: -12px; }
 }
