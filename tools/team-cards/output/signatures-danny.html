@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danny Patterson email signatures</title>
+<style>body{font-family:system-ui,Arial,sans-serif;background:#eceeed;color:#222;margin:0;padding:32px 20px}main{max-width:560px;margin:auto}h1{font-size:24px}h2{font-size:16px;margin:32px 0 8px}.sig{background:#fff;padding:16px;overflow-x:auto}button{margin-top:8px;min-height:44px;padding:0 18px;font:600 15px system-ui,Arial,sans-serif;border:0;border-radius:6px;background:#222;color:#fff;cursor:pointer}</style></head>
+<body><main><h1>Danny Patterson</h1><p>Click Copy, then paste into your signature settings in Outlook.</p>
+<h2>The Scanland Group</h2><div class="sig" id="tsg"><table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;background-color:#FFFFFF;" bgcolor="#FFFFFF"><tbody><tr>
+<td bgcolor="#FFFFFF" style="background-color:#FFFFFF;border-left:4px solid #1F2F79;padding:12px 20px 12px 14px;">
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tbody><tr>
+<td style="vertical-align:middle;padding-right:16px;"><img src="https://thescanlandgroup.com/assets/images/tsg.png" width="52" height="52" alt="The Scanland Group" style="display:block;width:52px;height:52px;border-radius:10px;"></td>
+<td style="vertical-align:top;"><table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tbody>
+<tr><td style="padding-bottom:2px;"><span style="font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;color:#111111;">Danny K. Patterson</span></td></tr>
+<tr><td style="padding-bottom:7px;"><span style="font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:#1F2F79;">Business Services Consultant</span></td></tr>
+<tr><td style="padding:5px 0;border-top:1px solid #1F2F79;"><span style="font-family:Arial,Helvetica,sans-serif;font-size:10px;color:#555555;"><a href="https://thescanlandgroup.com" style="font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:bold;color:#333333;text-decoration:none;">The Scanland Group</a> &middot; A Scanland Company</span></td></tr>
+<tr><td style="padding-bottom:3px;"><a href="mailto:danny@scanland.org" style="font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#1F2F79;text-decoration:none;">danny@scanland.org</a></td></tr>
+<tr><td><table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tbody><tr>
+<td style="padding-right:8px;"><a href="tel:+12514909781" style="font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#1F2F79;text-decoration:none;">(251) 490-9781</a></td>
+<td style="vertical-align:middle;"><a href="https://scanland.org/tsg/danny" style="font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:bold;color:#ffffff;background-color:#1F2F79;padding:2px 7px;border-radius:3px;text-decoration:none;">Save my contact&nbsp;&#8599;</a></td>
+</tr></tbody></table></td></tr>
+</tbody></table></td></tr></tbody></table>
+</td></tr></tbody></table></div><button type="button" data-for="tsg">Copy</button>
+</main><script>
+document.querySelectorAll('button').forEach(b => b.onclick = async () => {
+  const el = document.getElementById(b.dataset.for);
+  try {
+    await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([el.innerHTML], { type: 'text/html' }), 'text/plain': new Blob([el.innerText], { type: 'text/plain' }) })]);
+  } catch (e) {
+    const r = document.createRange(); r.selectNodeContents(el);
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand('copy'); s.removeAllRanges();
+  }
+  b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy', 2500);
+});
+</script></body></html>

@@ -1,0 +1,54 @@
+{
+  "companies": {
+    "sco": {
+      "name": "Scanland & Co", "site": "scanland.org", "tagline": "",
+      "ink": "#0F3D27", "soft": "#3D5C4A", "accent": "#7BB58C", "signatureBackground": "#F3E7D1",
+      "logo": "logo-scanland-co.webp", "signatureLogo": "https://scanland.org/assets/scanlandco.png"
+    },
+    "tsg": {
+      "name": "The Scanland Group", "site": "thescanlandgroup.com", "tagline": "A Scanland Company",
+      "ink": "#1F2F79", "soft": "#4A5487", "accent": "#1F2F79", "signatureBackground": "#FFFFFF",
+      "logo": "logo-scanland-group.webp", "signatureLogo": "https://thescanlandgroup.com/assets/images/tsg.png"
+    },
+    "jct": {
+      "name": "Jubilee Coffee & Tea", "site": "jubileecoffeeandtea.com", "tagline": "A Scanland Company",
+      "ink": "#1F4A47", "soft": "#40625F", "accent": "#F4D03F", "signatureBackground": "#FFFFFF",
+      "logo": "logo-jubilee.webp", "signatureLogo": "https://jubileecoffeeandtea.com/assets/images/jct.png"
+    },
+    "mdm": {
+      "name": "Mission-Driven Momentum", "site": "missiondrivenpod.com", "tagline": "A Scanland Podcast",
+      "ink": "#123945", "soft": "#3D5B65", "accent": "#F5C16C", "signatureBackground": "#FFFFFF",
+      "logo": "logo-mission-driven.webp", "signatureLogo": "https://missiondrivenpod.com/assets/images/missiondriven.png"
+    }
+  },
+  "people": [
+    {
+      "id": "will", "first": "Will", "last": "Scanland", "signatureName": "William M. (Will) Scanland",
+      "phone": "(251) 802-5678", "email": "will@scanland.org",
+      "linkedin": "https://www.linkedin.com/in/williamscanland", "photo": "will.jpg",
+      "roles": {
+        "sco": "Co-Founder",
+        "tsg": "Technology & Innovation Consultant",
+        "jct": "Director of Operations",
+        "mdm": "Host & Technical Producer"
+      }
+    },
+    {
+      "id": "pat", "first": "Pat", "last": "Scanland", "signatureName": "Patricia M. (Pat) Scanland",
+      "phone": "(251) 463-1153", "email": "pat@scanland.org",
+      "linkedin": "https://www.linkedin.com/in/patscanland", "photo": "pat.jpg",
+      "roles": {
+        "sco": "Co-Founder",
+        "tsg": "President & Chief Consultant",
+        "jct": "Director of Community Relations",
+        "mdm": "Lead Host"
+      }
+    },
+    {
+      "id": "danny", "first": "Danny", "last": "Patterson", "signatureName": "Danny K. Patterson",
+      "phone": "(251) 490-9781", "email": "danny@scanland.org",
+      "linkedin": "https://www.linkedin.com/in/dannykpatterson", "photo": "danny.jpg",
+      "roles": { "tsg": "Business Services Consultant" }
+    }
+  ]
+}

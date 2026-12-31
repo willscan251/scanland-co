@@ -96,6 +96,23 @@ export async function onRequestPost({ request, env }) {
     return page(502, 'Your message did not go through. Please try again in a minute, or email us directly.');
   }
 
+  // Tell Pressroom an inquiry came in and which post or email link brought it.
+  // Nothing about the person is sent. The message has already gone through, so a
+  // hiccup here is only logged.
+  try {
+    const from = new URL(request.headers.get('Referer') || request.url).searchParams.get('pr');
+    const source = [data.get('_src'), from].map((s) => String(s || '')).find((s) => /^[a-z0-9]{4,12}$/.test(s));
+    const r = await fetch('https://pressroom.scanland.org/api/inquiry', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Origin: new URL(request.url).origin },
+      body: JSON.stringify({ bureau: 'scanland-co', form: key, source }),
+      signal: AbortSignal.timeout(4000),
+    });
+    if (!r.ok) console.error('Pressroom refused the inquiry count', r.status);
+  } catch (e) {
+    console.error('Inquiry count failed', e);
+  }
+
   return done(form.redirect);
 }
 

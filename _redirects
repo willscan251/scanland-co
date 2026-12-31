@@ -1,2 +1,8 @@
 /scanlandco / 301
 /scanlandco.html / 301
+
+# Links in Pressroom's posts and emails: count the click, then come back here.
+/go/* https://pressroom.scanland.org/r/:splat 302
+
+# Keep the team card builder private.
+/tools/* / 302
